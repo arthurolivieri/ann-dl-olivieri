@@ -1,8 +1,8 @@
-site_name: Template de Entrega
-site_author: Sandmann, H.
-site_url: https://hsandmann.github.io/documentation.template
-repo_url: https://github.com/hsandmann/documentation.template
-repo_name: github/documentation.template
+site_name: Artificial Neural Networks and Deep Learning
+site_author: Olivieri, A.
+#site_url: https://hsandmann.github.io/documentation.template #ALTERAR
+repo_url: https://github.com/arthurolivieri/ann-dl-olivieri
+repo_name: github/ann-dl-olivieri
 
 theme:
   name: material
@@ -133,9 +133,10 @@ extra_javascript:
 
 nav:
   - Home: index.md
-  - Roteiros:
-    - Roteiro 1: ./roteiro1/main.md
-    - Roteiro 2: ./roteiro2/main.md
-    - Roteiro 3: ./roteiro3/main.md
-    - Roteiro 4: ./roteiro4/main.md
-  - Projeto: ./projeto/main.md
+  - EX-Home: index-example.md
+  - EX-Roteiros:
+    - EX-Roteiro 1: ./roteiro1/main.md
+    - EX-Roteiro 2: ./roteiro2/main.md
+    - EX-Roteiro 3: ./roteiro3/main.md
+    - EX-Roteiro 4: ./roteiro4/main.md
+  - EX-Projeto: ./projeto/main.md

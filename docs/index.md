@@ -1,20 +1,15 @@
-# Template de Entrega
+# **Documentação de entregas - Redes Neurais e Deep Learning**
 
 
-???+ info inline end "Edição"
-
-    2025.1
+## Por: Arthur Olivieri
 
 
-## Grupo/Kit X
+???+ info "Informações Gerais"
 
-1. João da Silva
-1. Pedro de Souza
-1. Maria Oliveira
-1. Grupo K
-    - João da Silva
-    - Pedro de Souza
-
+    - Universidade: Insper
+    - Disciplina: Redes Neurais e Deep Learning
+    - Semestre: 2025.2
+    - Professor: Humberto Sandmann
 
 
 !!! tip "Instruções"
